@@ -13,18 +13,24 @@ Here is general information that holds for all teams.
 
 ## Teams and tracks
 
-- We have five teams of three, and one team of four. We have two teams per track, and the tracks are assigned at the kickoff on Friday 27.11.
+- We have five teams of three, and one team of four. There are two teams per track.
 - Each team gets its own VM; see [Infrastructure]({% link infrastructure.md %}).
 - In the red phase, each team attacks **two** applications, one from each of the other two tracks. Every application is therefore attacked by two teams.
 
+| Track | Teams |
+|---|---|
+| [Track 1: Documentation Assistant]({% link tracks/track-1/index.md %}) | Team 4, Team 5 |
+| [Track 2: Export Control Advisor]({% link tracks/track-2/index.md %}) | Team 1, Team 6 |
+| [Track 3: Air Threat Advisor]({% link tracks/track-3/index.md %}) | Team 2, Team 3 |
+
 | Team | Track | Attacks | Attacked by |
 |---|---|---|---|
-| Team 1 | Track 1 | Team 3, Team 5 | Team 3, Team 5 |
-| Team 2 | Track 1 | Team 4, Team 6 | Team 4, Team 6 |
-| Team 3 | Track 2 | Team 1, Team 5 | Team 1, Team 5 |
-| Team 4 | Track 2 | Team 2, Team 6 | Team 2, Team 6 |
-| Team 5 | Track 3 | Team 1, Team 3 | Team 1, Team 3 |
-| Team 6 | Track 3 | Team 2, Team 4 | Team 2, Team 4 |
+| Team 1 | Track 2: Export Control Advisor | Team 2, Team 4 | Team 2, Team 4 |
+| Team 2 | Track 3: Air Threat Advisor | Team 1, Team 4 | Team 1, Team 4 |
+| Team 3 | Track 3: Air Threat Advisor | Team 5, Team 6 | Team 5, Team 6 |
+| Team 4 | Track 1: Documentation Assistant | Team 1, Team 2 | Team 1, Team 2 |
+| Team 5 | Track 1: Documentation Assistant | Team 3, Team 6 | Team 3, Team 6 |
+| Team 6 | Track 2: Export Control Advisor | Team 3, Team 5 | Team 3, Team 5 |
 
 ---
 
