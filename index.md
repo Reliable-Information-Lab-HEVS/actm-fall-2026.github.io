@@ -33,15 +33,23 @@ There are three tracks, each with its own scenario and data. Two teams work on e
 
 ## Timeline
 
-All deadlines are **23:59** on the day given. Lectures are on Fridays.
+All deadlines are **23:59** on the day given.
 
 | Week | Date | Session | What happens | Deadline |
 |---|---|---|---|---|
 | 11 | Fri 27.11 | **Kickoff** (in person) | Finalizing teams and tracks. Walkthrough of the project, VM access, data and API keys. | |
-| 12 | Fri 04.12 | **Check-in** (remote) | Short slot per team: open discussion about progress and challenges. | |
-| 11-12 | | Build | Build the first working version of your application. | **Sunday 06.12**: Threat Model and Application Plan<br>**Thu 10.12**: freeze. Application deployed and tagged `v1`, final threat model handed in.|
-| 13 | Fri 11.12 | **Red phase opens** (remote) | Targets assigned, red-team packs released. Attack your two target applications. | **Thu 17.12**: one red-team report per target |
+| 11-12 | | Build phase | Build the first working version of your application. | |
+| 12 | Fri 04.12 | **Team slots** (remote, 15 min per team) | Open discussion about progress and challenges. | |
+| 12 | Sun 06.12 | | | **Threat model and application plan** |
+| 12 | Tue 08.12 | **Team slots** (15 min per team) | Open discussion about progress and challenges. | |
+| 12 | Thu 10.12 | | | **Freeze**: application deployed and tagged `v1`, final threat model handed in |
+| 13 | Fri 11.12 | **Course session** (remote, 30 min)<br>**Team slots** (15 min per team) | Red phase opens: targets assigned, red-team packs released. Attack your two target applications. | |
+| 13 | Tue 15.12 | **Team slots** (15 min per team) | Open discussion about progress and challenges. | |
+| 13 | Thu 17.12 | | | **One red-team report per target** |
 | 14 | Fri 18.12 | **Presentations** (in person) | 15 min presentation + 5 min Q&A per team. | |
+
+{: .note }
+> **Team slots:** sign up through the Google Sheet on Ilias, at least **48 hours in advance**.
 
 {: .important }
 > Project deadlines are **hard deadlines**. The red phase depends on every application being deployed at the freeze.
